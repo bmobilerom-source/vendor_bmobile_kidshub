@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kids Hub</string>
+    <string name="home_subtitle">Your family tools in one place</string>
+    <string name="fun_time_title">Framework</string>
+    <string name="fun_time_summary">Open MicroG settings</string>
+    <string name="menu_store">Store</string>
+    <string name="menu_chat">Chat</string>
+    <string name="menu_system_ai">System AI</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_bmobile_fx">BMobile FX</string>
+    <string name="menu_zenith">Zenith</string>
+    <string name="hub_section_title">More</string>
+    <string name="open_chevron">›</string>
+
+    <string name="row_journal">Journal</string>
+    <string name="row_duress">Duress</string>
+    <string name="row_password_lock">Password lock</string>
+    <string name="row_accounts">Accounts</string>
+    <string name="row_default_apps">Default apps</string>
+    <string name="row_fmd">Location</string>
+    <string name="row_safe_alert">Safe Alert</string>
+    <string name="row_working_space">Working Space</string>
+    <string name="row_game_zone">Game Zone</string>
+    <string name="row_app_security">Application security</string>
+    <string name="row_permissions">Permissions</string>
+
+    <string name="permissions_title">Permissions</string>
+    <string name="permissions_subtitle">Control family and store access on this device</string>
+    <string name="perm_fmd_title">FMD settings</string>
+    <string name="perm_fmd_summary">Allow Find My Device to change secure settings</string>
+    <string name="perm_whitelist_title">Install whitelist</string>
+    <string name="perm_whitelist_summary">Restrict installation to whitelisted sources</string>
+    <string name="perm_aurora_title">Aurora permissions</string>
+    <string name="perm_aurora_summary">Install apps, storage, and grantable runtime permissions</string>
+    <string name="perm_usb_title">Block USB popup</string>
+    <string name="perm_usb_summary">Block USB connection dialogs</string>
+    <string name="perm_hide_notif_title">Hide notifications</string>
+    <string name="perm_hide_notif_summary">Hide notifications from selected tools (Aurora, FMD, and more)</string>
+    <string name="perm_game_zone_launcher_title">Show Game Zone in launcher</string>
+    <string name="perm_game_zone_launcher_summary">Show or hide the Game Zone app icon on the home screen</string>
+    <string name="perm_working_space_launcher_title">Show Working Space in launcher</string>
+    <string name="perm_working_space_launcher_summary">Show or hide the Working Space app icon on the home screen</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_summary">Manage which apps can draw over other apps</string>
+    <string name="perm_opening_links_title">Opening links</string>
+    <string name="perm_opening_links_summary">Choose which apps open supported links</string>
+    <string name="aurora_grant_on">Aurora Store permissions enabled</string>
+    <string name="aurora_grant_off">Aurora Store special permissions disabled</string>
+
+    <string name="title_duress">Duress</string>
+    <string name="title_password_lock">Password lock</string>
+    <string name="title_accounts">Manage accounts</string>
+    <string name="title_app_security">Application security</string>
+    <string name="title_fmd_location">Location</string>
+
+    <string name="err_generic">Could not open that feature</string>
+    <string name="err_microg">MicroG settings unavailable</string>
+    <string name="err_aurora">Store is not installed</string>
+    <string name="err_chat">Chat is not installed</string>
+    <string name="err_journal">Journal is not installed</string>
+    <string name="err_system_ai">System AI unavailable</string>
+    <string name="err_dashboard">Dashboard unavailable</string>
+    <string name="err_bmobile_fx">BMobile FX is unavailable</string>
+    <string name="err_zenith">Zenith is not installed</string>
+    <string name="err_fmd">Find My Device is not installed</string>
+    <string name="err_fmd_fallback">Find My Device app missing — opened location settings</string>
+    <string name="err_fmd_toggle">Could not change FMD secure settings</string>
+    <string name="err_safealert">Safe Alert is unavailable</string>
+    <string name="err_working_space">Working Space is unavailable</string>
+    <string name="err_game_zone">Game Zone is unavailable</string>
+    <string name="err_default_apps">Default apps unavailable</string>
+    <string name="err_perm_write">Could not save that setting</string>
+    <string name="err_aurora_toggle">Some Aurora permissions could not be changed</string>
+    <string name="err_overlay">Display over other apps unavailable</string>
+    <string name="err_opening_links">Opening links settings unavailable</string>
+</resources>

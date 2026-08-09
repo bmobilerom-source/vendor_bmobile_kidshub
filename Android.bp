@@ -1,0 +1,20 @@
+// BMobile Kids Hub — BullKeeper Kids–shaped launcher for on-device ROM features.
+// Original BullKeeper is GPLv3; this is an independent Apache-2.0 implementation.
+
+android_app {
+    name: "BMobileKidsHub",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    product_specific: true,
+    static_libs: [
+        "androidx.appcompat_appcompat",
+        "com.google.android.material_material",
+        "androidx.recyclerview_recyclerview",
+        "androidx.cardview_cardview",
+        "androidx.preference_preference",
+        "lottie",
+    ],
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soft teal family palette — cool surfaces, coral accent for hero banner -->
+    <color name="kidshub_bg">#FFF0F5F8</color>
+    <color name="kidshub_surface">#FFFFFFFF</color>
+    <color name="kidshub_surface_elevated">#FFF7FBFC</color>
+    <color name="kidshub_outline">#1A0F766E</color>
+
+    <color name="kidshub_primary">#FF0F766E</color>
+    <color name="kidshub_primary_container">#FFCCFBF1</color>
+    <color name="kidshub_on_primary">#FFFFFFFF</color>
+    <color name="kidshub_secondary">#FF0E7490</color>
+    <color name="kidshub_on_secondary">#FFFFFFFF</color>
+
+    <color name="kidshub_fun_start">#FFEA580C</color>
+    <color name="kidshub_fun_end">#FFF97316</color>
+    <color name="kidshub_fun">#FFEA580C</color>
+
+    <color name="kidshub_cell_a_start">#FF0F766E</color>
+    <color name="kidshub_cell_a_end">#FF14B8A6</color>
+    <color name="kidshub_cell_b_start">#FF0369A1</color>
+    <color name="kidshub_cell_b_end">#FF0EA5E9</color>
+    <color name="kidshub_cell_c_start">#FF0E7490</color>
+    <color name="kidshub_cell_c_end">#FF22D3EE</color>
+    <color name="kidshub_cell_d_start">#FF115E59</color>
+    <color name="kidshub_cell_d_end">#FF2DD4BF</color>
+    <color name="kidshub_cell_e_start">#FF1D4ED8</color>
+    <color name="kidshub_cell_e_end">#FF60A5FA</color>
+    <color name="kidshub_cell_f_start">#FFBE185D</color>
+    <color name="kidshub_cell_f_end">#FFF472B6</color>
+
+    <color name="kidshub_cell">#FF0F766E</color>
+    <color name="kidshub_row">#FFFFFFFF</color>
+    <color name="kidshub_on_cell">#FFFFFFFF</color>
+    <color name="kidshub_section">#FF134E4A</color>
+</resources>
