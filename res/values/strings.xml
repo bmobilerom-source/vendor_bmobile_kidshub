@@ -9,7 +9,7 @@
     <string name="menu_system_ai">System AI</string>
     <string name="menu_dashboard">Dashboard</string>
     <string name="menu_bmobile_fx">BMobile FX</string>
-    <string name="menu_zenith">Zenith</string>
+    <string name="menu_zenith">Screen time</string>
     <string name="hub_section_title">More</string>
     <string name="open_chevron">›</string>
 
@@ -62,7 +62,7 @@
     <string name="err_system_ai">System AI unavailable</string>
     <string name="err_dashboard">Dashboard unavailable</string>
     <string name="err_bmobile_fx">BMobile FX is unavailable</string>
-    <string name="err_zenith">Zenith is not installed</string>
+    <string name="err_zenith">Screen time is not installed</string>
     <string name="err_fmd">Find My Device is not installed</string>
     <string name="err_fmd_fallback">Find My Device app missing — opened location settings</string>
     <string name="err_fmd_toggle">Could not change FMD secure settings</string>

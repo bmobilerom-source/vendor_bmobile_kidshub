@@ -82,8 +82,9 @@ public final class FeatureLauncher {
                             R.string.err_bmobile_fx);
                     break;
                 case ZENITH:
-                    launchPackage(context, "com.etrisad.zenith",
-                            "com.etrisad.zenith.MainActivity", R.string.err_zenith);
+                    launchPackage(context, "nethical.digipaws",
+                            "nethical.digipaws.ui.activity.MainActivity",
+                            R.string.err_zenith);
                     break;
                 case WORKING_SPACE:
                     launchComponent(context, "com.bmobile.workingspace",
